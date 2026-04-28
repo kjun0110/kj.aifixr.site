@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "script": "run_train_four_tabular_adapters.py",
+  "metric": "accuracy",
+  "epochs": 1,
+  "benchmark_mode": "holdout",
+  "holdout_test_size": 0.2,
+  "train_csv": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\data\\train\\training.csv",
+  "n_samples": 132,
+  "feature_columns": [
+    "reporting_year",
+    "reporting_month",
+    "electricity_mwh",
+    "waste_ton",
+    "production_qty",
+    "temperature_c"
+  ],
+  "positive_class": "anomaly",
+  "algorithms_order": [
+    "lightgbm",
+    "xgboost",
+    "random_forest",
+    "logistic_regression"
+  ],
+  "results": [
+    {
+      "key": "lightgbm",
+      "display_name": "LightGBM",
+      "benchmark_mode": "holdout",
+      "cv_folds": 1,
+      "test_size": 0.2,
+      "accuracy_mean": 0.9629629629629629,
+      "accuracy_std": 0.0,
+      "n_train": 105,
+      "n_test": 27
+    },
+    {
+      "key": "xgboost",
+      "display_name": "XGBoost",
+      "benchmark_mode": "holdout",
+      "cv_folds": 1,
+      "test_size": 0.2,
+      "accuracy_mean": 0.9629629629629629,
+      "accuracy_std": 0.0,
+      "n_train": 105,
+      "n_test": 27
+    },
+    {
+      "key": "random_forest",
+      "display_name": "RandomForest",
+      "benchmark_mode": "holdout",
+      "cv_folds": 1,
+      "test_size": 0.2,
+      "accuracy_mean": 0.8888888888888888,
+      "accuracy_std": 0.0,
+      "n_train": 105,
+      "n_test": 27
+    },
+    {
+      "key": "logistic_regression",
+      "display_name": "LogisticRegression",
+      "benchmark_mode": "holdout",
+      "cv_folds": 1,
+      "test_size": 0.2,
+      "accuracy_mean": 0.6666666666666666,
+      "accuracy_std": 0.0,
+      "n_train": 105,
+      "n_test": 27
+    }
+  ],
+  "best_key": "lightgbm",
+  "best_display_name": "LightGBM",
+  "trained_at_utc": "2026-04-10T11:10:27.795220+00:00",
+  "saved_models": {
+    "lightgbm": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\adapter\\lightgbm.joblib",
+    "xgboost": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\adapter\\xgboost.joblib",
+    "random_forest": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\adapter\\random_forest.joblib",
+    "logistic_regression": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\adapter\\logistic_regression.joblib"
+  },
+  "note_ft_transformer": "FT-Transformer+LoRA는 본 스크립트와 별도. sklearn 어댑터만 adapter/에 저장.",
+  "note_epochs": "tabular 모델은 n_estimators/max_iter에 epochs를 곱해 예산을 맞춤. 딥러닝 에포크와는 다름."
+}

@@ -1,0 +1,49 @@
+name: Deploy to EC2
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    
+    - name: Deploy to EC2
+      env:
+        PRIVATE_KEY: ${{ secrets.EC2_SSH_KEY }}
+        HOST: ${{ secrets.EC2_HOST }}
+        USER: ubuntu
+      run: |
+        # SSH 키 설정
+        echo "$PRIVATE_KEY" > private_key.pem
+        chmod 600 private_key.pem
+        
+        # 코드 전송 — --delete 로 제거된 마이그레이션 등이 서버에 남지 않게 함
+        # (남은 구버전 alembic/versions/*.py 가 있으면 Multiple head revisions 오류 발생)
+        rsync -avz --delete -e "ssh -i private_key.pem -o StrictHostKeyChecking=no" \
+          --exclude '.git' \
+          --exclude 'venv' \
+          --exclude '__pycache__' \
+          --exclude '*.pyc' \
+          --exclude 'kj.pem' \
+          --exclude '.env' \
+          ./ $USER@$HOST:/home/ubuntu/app/
+        
+        # .env 파일 별도 전송 (Secrets에서)
+        echo "${{ secrets.ENV_FILE }}" | ssh -i private_key.pem -o StrictHostKeyChecking=no $USER@$HOST \
+          'cat > /home/ubuntu/app/.env'
+        
+        # 배포 스크립트 실행
+        ssh -i private_key.pem -o StrictHostKeyChecking=no $USER@$HOST \
+          'bash /home/ubuntu/app/scripts/deploy.sh'
+        
+        # 정리
+        rm -f private_key.pem
+    
+    - name: Deployment Status
+      run: echo "✅ Deployment to EC2 completed!"

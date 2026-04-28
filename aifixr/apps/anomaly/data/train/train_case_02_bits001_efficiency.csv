@@ -1,0 +1,2 @@
+label,reporting_year,reporting_month,electricity_mwh,waste_ton,production_qty,temperature_c,contract_power_mwh,facility_capacity_mwh
+anomaly,2025,2,16529,190,3800,2.5,22500,45000

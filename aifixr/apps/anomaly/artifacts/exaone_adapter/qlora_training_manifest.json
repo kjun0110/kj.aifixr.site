@@ -1,0 +1,25 @@
+{
+  "script": "run_train_exaone_qlora_training_csv.py",
+  "base_model_path": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\exaone-4.0-1.2b",
+  "training_csv": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\data\\train\\training.csv",
+  "output_dir": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\exaone_adapter",
+  "rows": 144,
+  "use_4bit": true,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "epochs": 5,
+  "lr": 0.0002,
+  "batch_size": 1,
+  "max_seq_length": 2048,
+  "target_modules": [
+    "down_proj",
+    "gate_proj",
+    "k_proj",
+    "o_proj",
+    "q_proj",
+    "up_proj",
+    "v_proj"
+  ],
+  "finished_at_utc": "2026-04-13T11:24:34.084294+00:00",
+  "resume_from": null
+}

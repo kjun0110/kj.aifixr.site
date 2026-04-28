@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "script": "epoch_train.py",
+  "adapter_kind": "dladapter",
+  "adapter_output_dir": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\dladapter",
+  "checkpoint": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\dladapter\\tabular_mlp.pt",
+  "train_csv": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\data\\train\\training.csv",
+  "trained_at_utc": "2026-04-12T09:10:24.096123+00:00",
+  "epochs": 10,
+  "batch_size": 16,
+  "lr": 0.001,
+  "hidden": 64,
+  "dropout": 0.15,
+  "resumed_from_checkpoint": false,
+  "best_val_accuracy": 0.896551724137931,
+  "ft_transformer_checkpoint": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\FT-transformer\\ft_transformer_trained.pt",
+  "ft_epochs": 200,
+  "note": "MLP+FT 동일 training.csv. FT는 artifacts/FT-transformer/ft_transformer_trained.pt. 정확도 벤치는 data/accuracy/run_pretrain_accuracy_check.py."
+}

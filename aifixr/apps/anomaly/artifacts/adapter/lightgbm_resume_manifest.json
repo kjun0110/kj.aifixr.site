@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "script": "run_train_lightgbm_resume.py",
+  "adapter_kind": "lightgbm_warm_start",
+  "train_csv": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\data\\train\\training.csv",
+  "lightgbm_joblib": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\adapter\\lightgbm.joblib",
+  "trees_before": 150,
+  "trees_after": 160,
+  "extra_trees_requested": 10,
+  "resumed": true,
+  "updated_at_utc": "2026-04-10T12:10:04.625111+00:00"
+}

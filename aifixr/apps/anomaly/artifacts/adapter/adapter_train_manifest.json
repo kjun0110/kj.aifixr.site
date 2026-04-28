@@ -1,0 +1,19 @@
+{
+  "schema_version": 3,
+  "status": "trained_tabular_four",
+  "created_at_utc": "2026-04-10T11:10:27.795220+00:00",
+  "artifacts_root": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts",
+  "adapter_output_dir": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\adapter",
+  "train_script": "run_train_four_tabular_adapters.py",
+  "algorithms": [
+    "lightgbm",
+    "xgboost",
+    "random_forest",
+    "logistic_regression"
+  ],
+  "last_train_csv": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\data\\train\\training.csv",
+  "best_adapter_key": "lightgbm",
+  "benchmark_results": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\adapter\\benchmark_results.json",
+  "epochs": 1,
+  "benchmark_mode": "holdout"
+}

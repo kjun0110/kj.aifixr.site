@@ -1,0 +1,10 @@
+{
+  "mode": "example",
+  "repo_id": "gthai/igh_classification_fttransformer",
+  "local_dir": "C:\\Users\\123\\Documents\\team project\\kj_work\\kj\\aifixr\\apps\\anomaly\\artifacts\\FT-transformer\\hub\\example_gthai_igh_classification",
+  "allow_patterns": [
+    "README.md",
+    "fixed_total_size/transformer_real0/best_model.pt"
+  ],
+  "note": "Hugging Face 모델 레포에서 받은 파일입니다. 직접 학습만 할 경우 이 .pt 는 없어도 되며, 다른 레포를 쓰려면 --repo/--files 로 받으면 됩니다."
+}

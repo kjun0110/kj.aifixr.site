@@ -1,0 +1,7 @@
+{
+  "include": ["aifixr", "main.py", "alembic"],
+  "extraPaths": ["."],
+  "typeCheckingMode": "basic",
+  "reportMissingImports": "warning",
+  "reportMissingModuleSource": false
+}
