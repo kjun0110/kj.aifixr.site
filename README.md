@@ -167,7 +167,7 @@ git push origin main
 ```
 
 GitHub Actions will automatically deploy to EC2.  
-배포 시 `scripts/deploy.sh`가 **`alembic upgrade head`** 를 실행합니다 (`.env`의 `DATABASE_URL` 필요). 스키마 변경 시 로컬에서 마이그레이션 파일을 만들고 Git에 포함해 푸시하세요.
+배포 시 `ec2-setup/deploy.sh`가 **`alembic upgrade head`** 를 실행합니다 (`.env`의 `DATABASE_URL` 필요). 스키마 변경 시 로컬에서 마이그레이션 파일을 만들고 Git에 포함해 푸시하세요.
 
 ## 📊 Monitoring
 

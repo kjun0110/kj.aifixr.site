@@ -40,7 +40,7 @@ jobs:
         
         # 배포 스크립트 실행
         ssh -i private_key.pem -o StrictHostKeyChecking=no $USER@$HOST \
-          'bash /home/ubuntu/app/scripts/deploy.sh'
+          'bash /home/ubuntu/app/ec2-setup/deploy.sh'
         
         # 정리
         rm -f private_key.pem

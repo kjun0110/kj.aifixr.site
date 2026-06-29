@@ -97,5 +97,5 @@ KJ 시스템의 **데이터 수집·제출·상태**와 관련된 테이블 이�
 
 ---
 
-**문서 위치**: `kj/architecture/DATA_MANAGEMENT_TABLES.md`  
+**문서 위치**: `kj/docs/architecture/DATA_MANAGEMENT_TABLES.md`  
 **최종 수정**: 2026-04-09

@@ -1234,4 +1234,4 @@ async def add_security_headers(request: Request, call_next):
 
 **작성일**: 2026-04-09  
 **버전**: 1.1  
-**문서 위치**: `kj/architecture/ARCHITECTURE.md`
+**문서 위치**: `kj/docs/architecture/ARCHITECTURE.md`
